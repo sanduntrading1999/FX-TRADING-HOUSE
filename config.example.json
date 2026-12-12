@@ -1,0 +1,36 @@
+{
+  "discord": {
+    "enabled": false,
+    "bot_token": "",
+    "webhook_url": "",
+    "voice_enabled": false,
+    "voice_channel_id": "",
+    "auto_join_voice": false,
+    "voice_language": "en",
+    "voice_name_en": "en-US-AriaNeural",
+    "bot_name": "GoldFlow FX News & Orderflow Bot",
+    "avatar_url": ""
+  },
+  "telegram": {
+    "enabled": true,
+    "bot_token": "YOUR_TELEGRAM_BOT_TOKEN",
+    "chat_id": "YOUR_TELEGRAM_CHAT_ID",
+    "goldflow_channel_id": ""
+  },
+  "trading": {
+    "target_currencies": ["USD"],
+    "min_impact": "Low",
+    "enable_breaking_war_news": true,
+    "enable_daily_orderflow_analysis": true,
+    "daily_analysis_utc_hour": 21,
+    "daily_analysis_utc_minute": 0,
+    "enable_daily_news_schedule": true,
+    "enable_us_holiday_alerts": true,
+    "daily_schedule_utc_hour": 0,
+    "daily_schedule_utc_minute": 0,
+    "pre_news_alert_minutes": [15, 5],
+    "breaking_news_poll_interval_seconds": 600,
+    "auto_poll_interval_seconds": 25,
+    "news_release_fast_poll_seconds": 4
+  }
+}
